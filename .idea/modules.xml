@@ -2,7 +2,9 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/http-3-quic.iml" filepath="$PROJECT_DIR$/.idea/http-3-quic.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/nersec-labs.iml" filepath="$PROJECT_DIR$/.idea/nersec-labs.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/nersec-labs@1.iml" filepath="$PROJECT_DIR$/.idea/nersec-labs@1.iml" />
     </modules>
   </component>
 </project>

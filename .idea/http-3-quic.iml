@@ -4,6 +4,7 @@
     <content url="file://$MODULE_DIR$/LAB1/HTTP_3_QUIC">
       <excludeFolder url="file://$MODULE_DIR$/LAB1/HTTP_3_QUIC/.venv" />
     </content>
+    <orderEntry type="jdk" jdkName="~/PycharmProjects/NERSEC_LABS/LAB1/HTTP_3_QUIC/.venv" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
   </component>
 </module>
