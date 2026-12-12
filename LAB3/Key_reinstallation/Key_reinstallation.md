@@ -10,13 +10,19 @@ I used Wireshark, tshark and Python.
 
 After opening the capture in Wireshark, the first step was to find the MAC of the telephone and the KRACK attack. I applied the filter **eapol** for this purpose. I noticed that the victim's telephone was Apple_15:01:ef, because we can see the last packets were Message 3 and 4, without Messages 1 and 2.
 
+    eapol
+
 <img width="870" height="274" alt="image" src="https://github.com/user-attachments/assets/30248c31-668c-415d-a20a-dd1b4bb96502" />
 
 I found the MAC address of this phone:
 
 <img width="510" height="130" alt="image" src="https://github.com/user-attachments/assets/7e5d8bc5-53c8-449d-ad1b-c10fbfff6849" />
 
-Then, I applied the filter **wlan.ta == f0:18:98:15:01:ef** to isolate the packets from this MAC.
+Then, I applied the filter 
+
+    wlan.ta == f0:18:98:15:01:ef
+
+to isolate the packets from this MAC.
 
 To see the PN sequences, I applied the Initialization Vector as a column, to better analyze how the PN rises and resets after the EAPOL Message 3, and then restarts.
 We can notice there are 2 packets with the same PN, frames 148 and 331, with hex PN (0x000000000008).
